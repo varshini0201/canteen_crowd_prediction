@@ -1,0 +1,16 @@
+Day,TimeSlot,MenuType,FoodPopularity,ExamWeek,Weather,Crowd
+Mon,Morning,Normal,Low,No,Sunny,Low
+Mon,Lunch,Normal,Medium,No,Sunny,Medium
+Mon,Evening,Special,High,No,Sunny,High
+Tue,Morning,Normal,Low,Yes,Rainy,Low
+Tue,Lunch,Special,High,No,Sunny,High
+Tue,Evening,Normal,Medium,No,Cloudy,Medium
+Wed,Morning,Normal,High,Yes,Sunny,Medium
+Wed,Lunch,Special,High,No,Sunny,High
+Wed,Evening,Festival,High,No,Sunny,High
+Thu,Morning,Normal,Low,No,Rainy,Low
+Thu,Lunch,Special,Medium,No,Sunny,Medium
+Thu,Evening,Normal,High,No,Cloudy,Medium
+Fri,Morning,Normal,Low,No,Sunny,Low
+Fri,Lunch,Festival,High,No,Sunny,High
+Fri,Evening,Special,Medium,No,Cloudy,Medium
